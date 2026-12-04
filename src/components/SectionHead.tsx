@@ -1,0 +1,1 @@
+export function SectionHead({index,kicker,title,desc}:{index:string;kicker:string;title:string;desc?:string}){return <div className="section-head"><div className="section-meta"><span>{index} /</span><span>{kicker}</span></div><h2>{title}</h2>{desc&&<p>{desc}</p>}</div>}
