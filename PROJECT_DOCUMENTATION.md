@@ -161,7 +161,7 @@ The following table maps the supplied functional inventory to the frontend imple
 
 ### Public homepage
 
-- Hero statement and community access actions.
+- Hero statement with staggered headline reveal, animated voice-signal bars, a floating Speak Up stamp and community access actions.
 - Three growth pillars: Speak, Connect and Lead.
 - Impact presentation without fabricated organisational totals.
 - University Immersion teaser with a continuously rotating "Learn by Doing" stamp.
